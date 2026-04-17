@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Room</title>
+
+<style>
+body { margin:0; font-family: Arial; }
+header, footer { background:#222; color:white; text-align:center; padding:15px; }
+nav { background:#444; text-align:center; padding:10px; }
+nav a { color:yellow; margin:15px; text-decoration:none; font-weight:bold; }
+
+.container { padding:20px; }
+
+.booking {
+    background:#f4f4f4;
+    padding:20px;
+    border-radius:8px;
+}
+
+input, select {
+    padding:8px;
+    margin:10px;
+}
+
+button {
+    padding:10px;
+    background:green;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Book Your Room</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="rooms.html">Rooms</a>
+<a href="booking.html">Book Now</a>
+</nav>
+
+<div class="container">
+
+<div class="booking">
+<h2>Booking Form</h2>
+
+<input type="text" placeholder="Your Name"><br>
+<input type="date"><br>
+<input type="date"><br>
+
+<select>
+<option>Select Room</option>
+<option>Single</option>
+<option>Double</option>
+<option>Deluxe</option>
+</select><br>
+
+<button>Book Now</button>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Grand Hotel</p>
+</footer>
+
+</body>
+</html>

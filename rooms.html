@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rooms</title>
+
+<style>
+body { margin:0; font-family: Arial; }
+header, footer { background:#222; color:white; text-align:center; padding:15px; }
+nav { background:#444; text-align:center; padding:10px; }
+nav a { color:yellow; margin:15px; text-decoration:none; font-weight:bold; }
+
+.container { padding:20px; }
+
+.card {
+    background:#f4f4f4;
+    padding:15px;
+    margin:15px 0;
+    border-radius:8px;
+}
+
+.available { color:green; font-weight:bold; }
+.not-available { color:red; font-weight:bold; }
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Room Availability</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="rooms.html">Rooms</a>
+<a href="booking.html">Book Now</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>Single Room - ₹2000</h2>
+<p class="available">Available</p>
+</div>
+
+<div class="card">
+<h2>Double Room - ₹3500</h2>
+<p class="not-available">Not Available</p>
+</div>
+
+<div class="card">
+<h2>Deluxe Room - ₹5000</h2>
+<p class="available">Available</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Grand Hotel</p>
+</footer>
+
+</body>
+</html>
